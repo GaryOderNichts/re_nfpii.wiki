@@ -7,6 +7,7 @@
 |Kirby and the Rainbow Curse|Works||
 |MARIO KART 8|Works||
 |Mario Tennis: Ultra Smash|Works||
+|POKKÉN TOURNAMENT|Works||
 |Shovel Knight|Works||
 |Super Mario Maker|Works||
 |Super Smash Bros. for Wii U|Works||
