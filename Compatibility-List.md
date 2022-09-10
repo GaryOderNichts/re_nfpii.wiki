@@ -2,6 +2,7 @@
 
 |Game|Status|Notes|
 |-|-|-|
+|Animal Crossing: amiibo Festival|Works||
 |Captain Toad: Treasure Tracker|Works||
 |Hyrule Warriors|Works||
 |Kirby and the Rainbow Curse|Works||
@@ -19,4 +20,3 @@
 |Mario Party 10|Partial|Amiibo settings required for unregistered amiibo|
 |Mini Mario & Friends amiibo Challenge|Partial|Amiibo settings required for unregistered amiibo|
 |Splatoon|Partial|Amiibo settings required for unregistered amiibo|
-|Animal Crossing: amiibo Festival|Not working|Calls `NFCGetTagInfo` to check if an amiibo is connected|
