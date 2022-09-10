@@ -6,4 +6,5 @@
 |Super Smash Bros. for Wii U|Works||
 |amiibo Touch & Play Nintendo Classics Highlights|Partial|Amiibo settings required for unregistered amiibo|
 |Splatoon|Partial|Amiibo settings required for unregistered amiibo|
+|Shovel Knight|Partial|Amiibo settings required for unregistered amiibo|
 |Animal Crossing: amiibo Festival|Not working|Calls `NFCGetTagInfo` to check if an amiibo is connected|
