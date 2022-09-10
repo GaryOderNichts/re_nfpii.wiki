@@ -1,4 +1,4 @@
-**Note: The Wii U Plugin System does not work in applets like the Amiibo settings, causing issues in several games which require registration though Amiibo settings**
+**Note: The Wii U Plugin System does not work in applets like the Amiibo settings, causing issues in several games which require registering through Amiibo settings**
 
 |Game|Status|Notes|
 |-|-|-|
