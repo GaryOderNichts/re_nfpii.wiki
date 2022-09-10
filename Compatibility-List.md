@@ -2,10 +2,17 @@
 
 |Game|Status|Notes|
 |-|-|-|
-|The Legend of Zelda Breath of the Wild|Works||
-|Super Smash Bros. for Wii U|Works||
-|Shovel Knight|Works||
+|Captain Toad: Treasure Tracker|Works||
+|Hyrule Warriors|Works||
+|Kirby and the Rainbow Curse|Works||
+|MARIO KART 8|Works||
 |Mario Tennis: Ultra Smash|Works||
+|Shovel Knight|Works||
+|Super Mario Maker|Works||
+|Super Smash Bros. for Wii U|Works||
+|The Legend of Zelda Breath of the Wild|Works||
+|THE LEGEND OF ZELDA Twilight Princess HD|Works||
 |amiibo Touch & Play Nintendo Classics Highlights|Partial|Amiibo settings required for unregistered amiibo|
+|Mario Party 10|Partial|Amiibo settings required for unregistered amiibo|
 |Splatoon|Partial|Amiibo settings required for unregistered amiibo|
 |Animal Crossing: amiibo Festival|Not working|Calls `NFCGetTagInfo` to check if an amiibo is connected|
