@@ -13,6 +13,7 @@
 |Taiko no Tatsujin Atsumete★ TomodachiDaisakusen!|Works||
 |The Legend of Zelda Breath of the Wild|Works||
 |THE LEGEND OF ZELDA Twilight Princess HD|Works||
+|Yoshi's Woolly World|Works||
 |amiibo Touch & Play Nintendo Classics Highlights|Partial|Amiibo settings required for unregistered amiibo|
 |Mario Party 10|Partial|Amiibo settings required for unregistered amiibo|
 |Mini Mario & Friends amiibo Challenge|Partial|Amiibo settings required for unregistered amiibo|
