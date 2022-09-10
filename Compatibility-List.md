@@ -10,6 +10,7 @@
 |Shovel Knight|Works||
 |Super Mario Maker|Works||
 |Super Smash Bros. for Wii U|Works||
+|Taiko no Tatsujin Atsumete★ TomodachiDaisakusen!|Works||
 |The Legend of Zelda Breath of the Wild|Works||
 |THE LEGEND OF ZELDA Twilight Princess HD|Works||
 |amiibo Touch & Play Nintendo Classics Highlights|Partial|Amiibo settings required for unregistered amiibo|
