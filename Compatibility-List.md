@@ -10,6 +10,7 @@
 |Mario Tennis: Ultra Smash|Works||
 |POKKÉN TOURNAMENT|Works||
 |Shovel Knight|Works||
+|Star Fox Zero|Works||
 |Super Mario Maker|Works||
 |Super Smash Bros. for Wii U|Works||
 |Taiko no Tatsujin Atsumete★ TomodachiDaisakusen!|Works||
