@@ -19,3 +19,6 @@
 |THE LEGEND OF ZELDA Twilight Princess HD|Works||
 |Yoshi's Woolly World|Works||
 |Mario Party 10|Works||
+|Mario & Sonic at the Rio 2016 Olympic Games|Untested||
+|Star Fox Guard|Untested||
+Word Puzzles by POWGI|Untested||
