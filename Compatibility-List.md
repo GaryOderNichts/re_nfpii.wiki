@@ -12,6 +12,7 @@
 |POKKÉN TOURNAMENT|Works||
 |Shovel Knight|Works||
 |Splatoon|Works||
+|Star Fox Guard|Works||
 |Star Fox Zero|Works||
 |Super Mario Maker|Works||
 |Super Smash Bros. for Wii U|Works||
@@ -21,4 +22,3 @@
 |Word Puzzles by POWGI|Works||
 |Yoshi's Woolly World|Works||
 |Mario & Sonic at the Rio 2016 Olympic Games|Untested||
-|Star Fox Guard|Untested||
