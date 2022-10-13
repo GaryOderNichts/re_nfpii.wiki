@@ -7,6 +7,7 @@
 |Kirby and the Rainbow Curse|Works||
 |MARIO KART 8|Works||
 |Mario Party 10|Works||
+|Mario & Sonic at the Rio 2016 Olympic Games|Works||
 |Mario Tennis: Ultra Smash|Works||
 |Mini Mario & Friends amiibo Challenge|Works||
 |POKKÉN TOURNAMENT|Works||
@@ -21,4 +22,3 @@
 |THE LEGEND OF ZELDA Twilight Princess HD|Works||
 |Word Puzzles by POWGI|Works||
 |Yoshi's Woolly World|Works||
-|Mario & Sonic at the Rio 2016 Olympic Games|Untested||
